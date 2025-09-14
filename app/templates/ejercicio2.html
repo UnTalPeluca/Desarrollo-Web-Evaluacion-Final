@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}Inicio de Sesión{% endblock %}
+
+{% block content %}
+<form method="POST" class="ejercicio2">
+  <h2>Inicio de sesión</h2>
+  <label>
+    Ingresa tu nombre <input type="text" name="usuario" value="{{ usuario }}" required>
+  </label>
+  <label>
+    Ingresa tu contraseña <input type="password" name="clave" value="{{ clave }}" required>
+  </label>
+  <button type="submit" class="primary-btn">Verificar</button>
+  {% if mensaje %}
+  <p>{{ mensaje }}</p>
+  {% endif %}
+</form>
+
+
+{% endblock %}
